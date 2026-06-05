@@ -1,0 +1,363 @@
+@font-face {
+  font-family: 'MierA';
+  src: url('/fonts/MierA-Regular.ttf');
+  font-display: swap;
+  font-weight: 400;
+  color: black;
+}
+
+html,
+body {
+  min-height: 100%;
+  font-size: 14px;
+  font-family: "MierA" !important;
+  font-weight: 400;
+  color: black;
+}
+
+#__next {
+  height: 100%;
+}
+
+code {
+  font-family: "MierA" !important;
+  font-weight: 400;
+  padding: 0.1rem 0.4rem;
+  font-size: 90%;
+  color: black;
+  border-radius: 0.1335rem;
+}
+
+code:not([class*='language-']):before,
+code:not([class*='language-']):after {
+  content: '`';
+}
+code[class*='language-'] {
+  padding: 0;
+}
+.css-1kcdmo2-MuiTypography-root,
+.css-51i0i9-MuiTypography-root {
+  color: black !important;
+}
+
+.statusDropDown {
+  padding: 5px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #355fb5;
+}
+.dropdown-container {
+  height: 45px !important;
+}
+.daily-schedule-date {
+  width: 100%;
+  height: 40px !important;
+  border: solid lightgray 1px;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+.MuiDialog-paperWidthSm{
+  width: 100% !important;
+  height: 70% !important;
+}
+
+/* CSS (you can include this in your project's stylesheet) */
+
+.document-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  background-color: #fff;
+}
+
+.document-info {
+  flex-grow: 1;
+  padding-right: 10px;
+}
+
+.document-action {
+  flex-shrink: 0;
+}
+
+.download-button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.addButton{
+  width: '40px';
+  padding: 5px !important;
+  margin: 0px !important;
+  margin-right: 26px !important;
+}
+
+.date_picker{
+  padding: 10px;
+    border-radius: 7px;
+    border: 1px solid rgb(195 190 210 / 87%);
+    width: 100%;
+}
+
+.download-button:hover {
+  background-color: #0056b3;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.date_picker_error {
+  padding: 10px;
+    border-radius: 7px;
+    border: 1px solid rgba(248, 6, 30, 0.87);
+    width: 100%;
+}
+.student_progress{
+  width: 40px;
+  border: none;
+  text-align: center;
+  height: 40px;
+  border-radius: 20px;
+  padding-top:5px ;
+  cursor: pointer
+}
+.student_progress.MuiButtonBase-root:hover{
+  color: white;
+  background-color: #355fb5 !important;
+}
+
+.student_document{
+  background-color: #e5e5e5;
+    padding: 5px 10px;
+    margin: 0;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.student_education{
+  margin-left: 20px !important;
+  margin-bottom: 10px !important;
+}
+
+.student_education:hover{
+  color: white;
+  background-color: #355fb5 !important;
+}
+
+.student_backlogs{
+  margin: 10px !important;
+  margin-left: 20px !important;
+}
+.student_backlogs:hover{
+  color: white;
+  background-color: #355fb5 !important;
+}
+.student_testScore{
+  /* margin-right: 10px !important; */
+  margin-left: 22px !important;
+  border-radius:20px !important;
+}
+.student_testScore:hover{
+  color: white;
+  background-color: #355fb5 !important;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.demo-wrapper {
+  border: 1px solid #EAEAEA;
+}
+
+.demo-editor {
+  border: 1px solid #EAEAEA;
+}
+
+/* Print Css */
+@media print {
+  @page {
+    margin: 0; /* Remove default margins */
+  }
+  body {
+    margin: 1cm; /* Add some margins if needed */
+  }
+  /* Hide headers and footers */
+  header, footer {
+    display: none;
+  }
+  /* Alternatively, hide the specific elements containing URLs */
+  .website-url {
+    display: none;
+  }
+}
+
+.custom-row {
+  border-bottom: 1px solid rgba(204, 204, 204, 0.5) !important; 
+}
+
+.loader {
+  width: 22px;
+  height: 22px;
+  border: 3px solid #fff;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #print-content, #print-content * {
+    visibility: visible;
+  }
+
+  #print-content {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  #print-content {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    color: #111827;
+    background: white;
+  }
+
+  #print-content * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  @page {
+    margin: 20mm;
+    size: A4;
+  }
+
+  @media print {
+    #print-content div {
+      box-shadow: none !important;
+    }
+  }
+
+  #barcode {
+    height: 50% !important;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+#divider {
+  margin-bottom: 4px !important;
+}
+
+#textData {
+  margin-left: 4px !important;
+}
+
+#barcode svg {
+  max-height: 100%;
+  width: auto; 
+}
+
+  #pdfContent {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 2.4cm;
+    width: 3.2cm;
+    font-size: 6px !important;
+    line-height: 5px !important;
+    margin: 15px 0 0 15px !important;
+    padding: 0 !important; 
+    box-sizing: border-box;
+    overflow: hidden;
+    word-wrap: break-word;
+    display: block; 
+  }
+
+  #pdfContent img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  @page {
+    margin: 0;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+@media print {
+  body * {
+      visibility: hidden;
+  }
+  #print-content, #print-content * {
+      visibility: visible;
+  }
+  #print-content {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+  }
+}
+
+.shimmer {
+  position: relative;
+  display: inline-block;
+  max-width: 200px;
+  max-height: 200px;
+}
+
+.shimmer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  -webkit-mask: linear-gradient(-60deg, #000 30%, #0005, #000 70%) right/300% 100%;
+  mask: linear-gradient(-60deg, #000 30%, #0005, #000 70%) right/300% 100%;
+  background-repeat: no-repeat;
+  animation: shimmer 2.5s infinite;
+}

@@ -1,0 +1,151 @@
+{
+  "field": [
+    {
+      "title": "stock_id",
+      "field": "stock_id"
+    },
+    {
+      "title": "shape Name",
+      "field": "shapeName"
+    },
+    {
+      "title": "status",
+      "field": "status"
+    },
+    {
+      "title": "weight",
+      "field": "weight"
+    },
+    {
+      "title": "clarity Name",
+      "field": "clarityName"
+    },
+    {
+      "title": "color Name",
+      "field": "colorName"
+    },
+    {
+      "title": "color intensity Name",
+      "field": "color_intensityName"
+    },
+    {
+      "title": "depth_value",
+      "field": "depth_value"
+    },
+    {
+      "title": "fluorescence Name",
+      "field": "fluorescenceName"
+    },
+    {
+      "title": "lab Name",
+      "field": "labName"
+    },
+    {
+      "title": "polish Name",
+      "field": "polishName"
+    },
+    {
+      "title": "quantity",
+      "field": "quantity"
+    },
+    {
+      "title": "rate",
+      "field": "rate"
+    },
+    {
+      "title": "ratio",
+      "field": "ratio"
+    },
+    {
+      "title": "report",
+      "field": "report"
+    },
+    {
+      "title": "symmetry Name",
+      "field": "symmetryName"
+    },
+    {
+      "title": "table_value",
+      "field": "table_value"
+    },
+    {
+      "title": "measurement_depth",
+      "field": "measurement_depth"
+    },
+    {
+      "title": "measurement_height",
+      "field": "measurement_height"
+    },
+    {
+      "title": "measurement_width",
+      "field": "measurement_width"
+    },
+    {
+      "title": "user_comments",
+      "field": "user_comments"
+    },
+    {
+      "title": "admin_comments",
+      "field": "admin_comments"
+    },
+    {
+      "title": "local_location",
+      "field": "local_location"
+    }
+  ],
+
+  "looseField": [
+    {
+        "title": "availability",
+        "field": "availability"
+    },
+    {
+        "title": "clarity",
+        "field": "clarity"
+    },
+    {
+        "title": "color",
+        "field": "color"
+    },
+    {
+        "title": "cut_grade",
+        "field": "cut_grade"
+    },
+    {
+        "title": "measurements",
+        "field": "measurements"
+    },
+    {
+        "title": "polish",
+        "field": "polish"
+    },
+    {
+        "title": "price_ct",
+        "field": "price_ct"
+    },
+    {
+        "title": "shape",
+        "field": "shape"
+    },
+    {
+        "title": "stock_id",
+        "field": "stock_id"
+    },
+    {
+        "title": "stone",
+        "field": "stone"
+    },
+    {
+        "title": "symmetry",
+        "field": "symmetry"
+    },
+    {
+        "title": "total_price",
+        "field": "total_price"
+    },
+    {
+        "title": "weight",
+        "field": "weight"
+    }
+  ]
+}
