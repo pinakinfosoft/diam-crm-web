@@ -4,6 +4,8 @@ import {
   Box,
   Card,
   CardContent,
+  Chip,
+  Divider,
   Grid,
   Typography,
 } from '@mui/material'
@@ -238,205 +240,213 @@ const Home = () => {
   }, [])
 
   return (
-    <Box sx={{ minHeight: '100vh', p: 3 }}>
-      <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 3 }}>
-        <Box>
-          <Typography variant='h4' sx={{ fontWeight: 600, color: '#111827', mb: 0.5 }}>
-            Dashboard
-          </Typography>
-          <Typography variant='body2' sx={{ color: '#6B7280', fontSize: '14px' }}>
-            Welcome back, here's your real-time business overview.
-          </Typography>
+    <Box sx={{ minHeight: '100vh', bgcolor: '#F8F9FB', p: { xs: 2, md: 3 } }}>
+
+      {/* ── Hero welcome banner ── */}
+      <Box
+        sx={{
+          background: 'linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)',
+          borderRadius: '20px',
+          p: { xs: 3, md: 4 },
+          mb: 3,
+          position: 'relative',
+          overflow: 'hidden',
+        }}
+      >
+        {/* decorative circles */}
+        <Box sx={{ position: 'absolute', top: -40, right: -40, width: 180, height: 180, borderRadius: '50%', background: 'rgba(188,81,129,0.15)', pointerEvents: 'none' }} />
+        <Box sx={{ position: 'absolute', bottom: -30, right: 120, width: 100, height: 100, borderRadius: '50%', background: 'rgba(188,81,129,0.08)', pointerEvents: 'none' }} />
+
+        <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 2, position: 'relative' }}>
+          <Box>
+            <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 1 }}>
+              <Box sx={{ width: 8, height: 8, borderRadius: '50%', bgcolor: '#BC5181' }} />
+              <Typography sx={{ color: 'rgba(255,255,255,0.5)', fontSize: '12px', fontWeight: 500, letterSpacing: 1.5, textTransform: 'uppercase' }}>
+                Silver Specialist Inc
+              </Typography>
+            </Box>
+            <Typography variant='h4' sx={{ fontWeight: 700, color: '#fff', mb: 0.5, letterSpacing: '-0.5px' }}>
+              Business Overview
+            </Typography>
+            <Typography sx={{ color: 'rgba(255,255,255,0.45)', fontSize: '14px' }}>
+              Real-time diamond &amp; jewellery analytics
+            </Typography>
+          </Box>
+          <Box sx={{ display: 'flex', gap: 2 }}>
+            {[
+              { label: 'Memo', value: dashboard?.totalMemo || '0', icon: 'tabler:clipboard-text' },
+              { label: 'Invoices', value: dashboard?.totalInvoice || '0', icon: 'tabler:file-invoice' },
+            ].map((kpi, i) => (
+              <Box key={i} sx={{ textAlign: 'center', bgcolor: 'rgba(255,255,255,0.06)', borderRadius: '14px', px: 3, py: 2, border: '1px solid rgba(255,255,255,0.08)' }}>
+                <Icon icon={kpi.icon} fontSize='18px' color='#BC5181' />
+                <Typography sx={{ color: '#fff', fontWeight: 700, fontSize: '22px', lineHeight: 1.2, mt: 0.5 }}>{kpi.value}</Typography>
+                <Typography sx={{ color: 'rgba(255,255,255,0.4)', fontSize: '11px', fontWeight: 500 }}>{kpi.label}</Typography>
+              </Box>
+            ))}
+          </Box>
         </Box>
       </Box>
-      <Grid container spacing={3} sx={{ mb: 3 }}>
+
+      {/* ── KPI stat cards ── */}
+      <Grid container spacing={2.5} sx={{ mb: 3 }}>
         {cardData.map((card, index) => (
           <Grid item xs={12} sm={6} md={3} key={index}>
-            <Card
-              sx={{
-                borderRadius: '16px',
-                boxShadow: '0 1px 2px rgba(0,0,0,0.05)',
-                border: 'none',
-                bgcolor: '#FFFFFF',
-                transition: 'all 0.2s ease',
-                overflow: 'visible',
-                position: 'relative',
-                '&:hover': {
-                  boxShadow: '0 8px 16px rgba(0,0,0,0.1)',
-                  transform: 'translateY(-4px)'
-                }
-              }}
-            >
-              <CardContent >
-                <Box sx={{ display: 'flex', alignItems: 'center', gap: 4 }}>
-                  <Box
-                    sx={{
-                      width: 52,
-                      height: 52,
-                      borderRadius: '12px',
-                      bgcolor: card.bgColor,
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      flexShrink: 0
-                    }}
-                  >
-                    <Icon icon={card.icon} fontSize='26px' color={card.color} />
+            <Card sx={{
+              borderRadius: '16px',
+              border: '1px solid #F0F0F5',
+              boxShadow: '0 2px 8px rgba(0,0,0,0.04)',
+              bgcolor: '#fff',
+              transition: 'all 0.25s ease',
+              overflow: 'hidden',
+              position: 'relative',
+              '&:hover': { boxShadow: '0 8px 24px rgba(0,0,0,0.10)', transform: 'translateY(-3px)' }
+            }}>
+              {/* colored top accent bar */}
+              <Box sx={{ height: 3, background: `linear-gradient(90deg, ${card.color}, ${card.color}88)` }} />
+              <CardContent sx={{ p: 2.5 }}>
+                <Box sx={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', mb: 2 }}>
+                  <Box sx={{
+                    width: 44, height: 44, borderRadius: '12px',
+                    bgcolor: card.bgColor,
+                    display: 'flex', alignItems: 'center', justifyContent: 'center',
+                  }}>
+                    <Icon icon={card.icon} fontSize='22px' color={card.color} />
                   </Box>
-                  <Box sx={{ flex: 1, minWidth: 0 }}>
-                    <Typography variant='body2' sx={{ color: '#6B7280', fontSize: '13px', fontWeight: 500, mb: 0.5, lineHeight: 1.3 }}>
-                      {card.title}
-                    </Typography>
-                    <Box sx={{ display: 'flex', alignItems: 'baseline', gap: 0.5 }}>
-                      {card.title.includes('Price') && (
-                        <Typography
-                          component='span'
-                          sx={{
-                            fontWeight: 600,
-                            color: '#9CA3AF',
-                            fontSize: '16px',
-                            lineHeight: 1
-                          }}
-                        >
-                          $
-                        </Typography>
-                      )}
-                      <Typography
-                        component='span'
-                        sx={{
-                          fontWeight: 700,
-                          color: '#1F2937',
-                          fontSize: '26px',
-                          letterSpacing: '-1px',
-                          lineHeight: 1
-                        }}
-                      >
-                        {card.value.replace(/^\$/, '').replace(/\sct$/, '')}
-                      </Typography>
-                      {card.value.endsWith('ct') && (
-                        <Typography
-                          component='span'
-                          sx={{
-                            fontWeight: 600,
-                            color: '#9CA3AF',
-                            fontSize: '13px',
-                            lineHeight: 1,
-                            ml: 0.3
-                          }}
-                        >
-                          ct
-                        </Typography>
-                      )}
-                    </Box>
+                  <Box sx={{
+                    width: 28, height: 28, borderRadius: '8px',
+                    bgcolor: '#F8F9FB',
+                    display: 'flex', alignItems: 'center', justifyContent: 'center',
+                  }}>
+                    <Icon icon='tabler:trending-up' fontSize='14px' color='#9CA3AF' />
                   </Box>
+                </Box>
+                <Typography sx={{ color: '#6B7280', fontSize: '12px', fontWeight: 500, mb: 0.5, textTransform: 'uppercase', letterSpacing: 0.5 }}>
+                  {card.title}
+                </Typography>
+                <Box sx={{ display: 'flex', alignItems: 'baseline', gap: 0.5 }}>
+                  {card.title.includes('Price') && (
+                    <Typography component='span' sx={{ fontWeight: 600, color: card.color, fontSize: '14px' }}>$</Typography>
+                  )}
+                  <Typography component='span' sx={{ fontWeight: 800, color: '#111827', fontSize: '28px', letterSpacing: '-1.5px', lineHeight: 1 }}>
+                    {card.value.replace(/^\$/, '').replace(/\sct$/, '')}
+                  </Typography>
+                  {card.value.endsWith('ct') && (
+                    <Typography component='span' sx={{ fontWeight: 600, color: '#9CA3AF', fontSize: '12px', ml: 0.3 }}>ct</Typography>
+                  )}
                 </Box>
               </CardContent>
             </Card>
           </Grid>
         ))}
       </Grid>
-      <Grid container spacing={3} sx={{ mb: 3 }}>
+
+      {/* ── Charts row ── */}
+      <Grid container spacing={2.5} sx={{ mb: 2.5 }}>
+
+        {/* Sales vs Purchases */}
         <Grid item xs={12} md={6}>
-          <Card
-            sx={{
-              borderRadius: '16px',
-              boxShadow: '0 1px 2px rgba(0,0,0,0.05)',
-              border: 'none',
-              bgcolor: '#FFFFFF',
-              height: '100%'
-            }}
-          >
-            <CardContent sx={{ p: 4 }}>
-              <Typography variant='h6' sx={{ fontWeight: 600, fontSize: '15px', color: '#1F2937', mb: 0.5 }}>
-                Sales vs. Purchases
-              </Typography>
-              <Box sx={{ display: 'flex', alignItems: 'center', gap: 3, mt: 2.5, mb: 1 }}>
-                <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                  <Box sx={{ width: 14, height: 3, borderRadius: '2px', bgcolor: '#EC4899' }} />
-                  <Typography variant='caption' sx={{ color: '#6B7280', fontSize: '12px', fontWeight: 500 }}>Sales</Typography>
+          <Card sx={{ borderRadius: '16px', border: '1px solid #F0F0F5', boxShadow: '0 2px 8px rgba(0,0,0,0.04)', bgcolor: '#fff', height: '100%' }}>
+            <CardContent sx={{ p: 3 }}>
+              <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 0.5 }}>
+                <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
+                  <Box sx={{ width: 36, height: 36, borderRadius: '10px', bgcolor: '#FDF2F8', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <Icon icon='tabler:chart-bar' fontSize='18px' color='#BC5181' />
+                  </Box>
+                  <Box>
+                    <Typography sx={{ fontWeight: 700, fontSize: '14px', color: '#111827' }}>Sales vs. Purchases</Typography>
+                    <Typography sx={{ color: '#9CA3AF', fontSize: '11px' }}>Monthly comparison</Typography>
+                  </Box>
                 </Box>
-                <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                  <Box sx={{ width: 14, height: 3, borderRadius: '2px', bgcolor: '#D1D5DB' }} />
-                  <Typography variant='caption' sx={{ color: '#6B7280', fontSize: '12px', fontWeight: 500 }}>Purchases</Typography>
+                <Box sx={{ display: 'flex', gap: 2 }}>
+                  {[{ color: '#BC5181', label: 'Sales' }, { color: '#E5E7EB', label: 'Purchases' }].map(l => (
+                    <Box key={l.label} sx={{ display: 'flex', alignItems: 'center', gap: 0.6 }}>
+                      <Box sx={{ width: 10, height: 10, borderRadius: '3px', bgcolor: l.color }} />
+                      <Typography sx={{ fontSize: '11px', color: '#6B7280', fontWeight: 500 }}>{l.label}</Typography>
+                    </Box>
+                  ))}
                 </Box>
               </Box>
+              <Divider sx={{ my: 2, borderColor: '#F3F4F6' }} />
               {isChartReady && typeof window !== 'undefined' ? (
-                <Charts
-                  type='bar'
-                  height={300}
-                  options={getSalesPurchasesOptions(salesPurchasesData.categories)}
-                  series={salesPurchasesData.series}
-                />
+                <Charts type='bar' height={280} options={getSalesPurchasesOptions(salesPurchasesData.categories)} series={salesPurchasesData.series} />
               ) : (
-                <Box sx={{ height: 290, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <Box sx={{ height: 280, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <Typography variant='body2' color='text.secondary'>Loading chart...</Typography>
                 </Box>
               )}
             </CardContent>
           </Card>
         </Grid>
+
+        {/* Inventory by Shape */}
         <Grid item xs={12} md={6}>
-          <Card
-            sx={{
-              borderRadius: '16px',
-              boxShadow: '0 1px 2px rgba(0,0,0,0.05)',
-              border: 'none',
-              bgcolor: '#FFFFFF',
-              height: '100%'
-            }}
-          >
-            <CardContent sx={{ p: 4, pb: 2, '&:last-child': { pb: 2 } }}>
-              <Box sx={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', mb: 2 }}>
-                <Box>
-                  <Typography variant='h6' sx={{ fontWeight: 600, fontSize: '15px', color: '#1F2937', mb: 0.5 }}>
-                    Inventory Composition by Shape
-                  </Typography>
-                  <Typography variant='caption' sx={{ color: '#6B7280', fontSize: '12px', fontWeight: 500 }}>
-                    {dashboard?.totalAvailableCarat ? `${dashboard.totalAvailableCarat} ct` : '0 ct'}
-                  </Typography>
+          <Card sx={{ borderRadius: '16px', border: '1px solid #F0F0F5', boxShadow: '0 2px 8px rgba(0,0,0,0.04)', bgcolor: '#fff', height: '100%' }}>
+            <CardContent sx={{ p: 3 }}>
+              <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 0.5 }}>
+                <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
+                  <Box sx={{ width: 36, height: 36, borderRadius: '10px', bgcolor: '#EEF2FF', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <Icon icon='tabler:diamond' fontSize='18px' color='#6366F1' />
+                  </Box>
+                  <Box>
+                    <Typography sx={{ fontWeight: 700, fontSize: '14px', color: '#111827' }}>Inventory by Shape</Typography>
+                    <Typography sx={{ color: '#9CA3AF', fontSize: '11px' }}>
+                      {dashboard?.totalAvailableCarat ? `${dashboard.totalAvailableCarat} ct total` : 'Stone distribution'}
+                    </Typography>
+                  </Box>
                 </Box>
+                <Chip label={`${inventoryData.series.length} shapes`} size='small' sx={{ fontSize: '10px', height: 22, bgcolor: '#F3F4F6', color: '#6B7280', fontWeight: 600 }} />
               </Box>
               <Box sx={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fill, minmax(125px, 1fr))',
-                gap: 0.8,
-                mb: 1.5,
-                maxHeight: '50px',
-                overflow: 'auto',
-                '&::-webkit-scrollbar': {
-                  height: '4px',
-                  width: '4px',
-                },
-                '&::-webkit-scrollbar-track': {
-                  background: '#F3F4F6',
-                  borderRadius: '4px',
-                },
-                '&::-webkit-scrollbar-thumb': {
-                  background: '#EC4899',
-                  borderRadius: '4px',
-                  '&:hover': {
-                    background: '#9CA3AF',
-                  }
-                }
+                display: 'flex', flexWrap: 'wrap', gap: 0.8, my: 1.5, maxHeight: 44, overflow: 'hidden',
               }}>
-                {inventoryData.series.map((item: any, idx: number) => {
+                {inventoryData.series.slice(0, 10).map((item: any, idx: number) => {
                   const colorCode = getColorCode(item.name)
-
                   return (
-                    <Box key={idx} sx={{ display: 'flex', alignItems: 'center', gap: 0.5 }}>
-                      <Box sx={{ width: 8, height: 8, borderRadius: '50%', bgcolor: colorCode, flexShrink: 0, border: colorCode === '#FFFFFF' ? '1px solid #E5E7EB' : 'none' }} />
-                      <Typography variant='caption' sx={{ color: '#6B7280', fontSize: '9px', fontWeight: 500, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{item.name}</Typography>
+                    <Box key={idx} sx={{ display: 'flex', alignItems: 'center', gap: 0.5, bgcolor: '#F8F9FB', borderRadius: '6px', px: 1, py: 0.3 }}>
+                      <Box sx={{ width: 7, height: 7, borderRadius: '50%', bgcolor: colorCode, flexShrink: 0, border: colorCode === '#FFFFFF' ? '1px solid #E5E7EB' : 'none' }} />
+                      <Typography sx={{ color: '#6B7280', fontSize: '10px', fontWeight: 500 }}>{item.name}</Typography>
                     </Box>
                   )
                 })}
               </Box>
+              <Divider sx={{ mb: 1, borderColor: '#F3F4F6' }} />
               {isChartReady && typeof window !== 'undefined' ? (
-                <Charts
-                  type='bar'
-                  height={300}
-                  options={getInventoryOptions(inventoryData.categories, inventoryData.series)}
-                  series={inventoryData.series}
-                />
+                <Charts type='bar' height={260} options={getInventoryOptions(inventoryData.categories, inventoryData.series)} series={inventoryData.series} />
+              ) : (
+                <Box sx={{ height: 260, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <Typography variant='body2' color='text.secondary'>Loading chart...</Typography>
+                </Box>
+              )}
+            </CardContent>
+          </Card>
+        </Grid>
+      </Grid>
+
+      {/* ── Bottom row: area chart + transactions ── */}
+      <Grid container spacing={2.5}>
+
+        {/* Memo Value Over Time */}
+        <Grid item xs={12} md={8}>
+          <Card sx={{ borderRadius: '16px', border: '1px solid #F0F0F5', boxShadow: '0 2px 8px rgba(0,0,0,0.04)', bgcolor: '#fff', height: '100%' }}>
+            <CardContent sx={{ p: 3 }}>
+              <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 0.5 }}>
+                <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
+                  <Box sx={{ width: 36, height: 36, borderRadius: '10px', bgcolor: '#ECFDF5', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <Icon icon='tabler:timeline' fontSize='18px' color='#10B981' />
+                  </Box>
+                  <Box>
+                    <Typography sx={{ fontWeight: 700, fontSize: '14px', color: '#111827' }}>Memo Value Over Time</Typography>
+                    <Typography sx={{ color: '#9CA3AF', fontSize: '11px' }}>Trend of outstanding memo value</Typography>
+                  </Box>
+                </Box>
+                <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.8, bgcolor: '#FDF2F8', borderRadius: '8px', px: 1.5, py: 0.5 }}>
+                  <Box sx={{ width: 8, height: 8, borderRadius: '50%', bgcolor: '#BC5181' }} />
+                  <Typography sx={{ fontSize: '11px', color: '#BC5181', fontWeight: 600 }}>Memo Value</Typography>
+                </Box>
+              </Box>
+              <Divider sx={{ my: 2, borderColor: '#F3F4F6' }} />
+              {isChartReady && typeof window !== 'undefined' ? (
+                <Charts type='area' height={300} options={getMemoValueOptions(memoValueData.categories)} series={memoValueData.series} />
               ) : (
                 <Box sx={{ height: 300, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <Typography variant='body2' color='text.secondary'>Loading chart...</Typography>
@@ -445,110 +455,82 @@ const Home = () => {
             </CardContent>
           </Card>
         </Grid>
-      </Grid>
-      <Grid container spacing={3}>
-        <Grid item xs={12} md={8}>
-          <Card
-            sx={{
-              borderRadius: '16px',
-              boxShadow: '0 1px 2px rgba(0,0,0,0.05)',
-              border: 'none',
-              bgcolor: '#FFFFFF',
-              height: '100%'
-            }}
-          >
-            <CardContent sx={{ p: 4 }}>
-              <Typography variant='h6' sx={{ fontWeight: 600, fontSize: '15px', color: '#1F2937', mb: 3.5 }}>
-                Memo Value Over Time
-              </Typography>
-              {isChartReady && typeof window !== 'undefined' ? (
-                <Charts
-                  type='area'
-                  height={320}
-                  options={getMemoValueOptions(memoValueData.categories)}
-                  series={memoValueData.series}
-                />
+
+        {/* Recent Transactions */}
+        <Grid item xs={12} md={4}>
+          <Card sx={{ borderRadius: '16px', border: '1px solid #F0F0F5', boxShadow: '0 2px 8px rgba(0,0,0,0.04)', bgcolor: '#fff', height: '100%' }}>
+            <CardContent sx={{ p: 3 }}>
+              <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 0.5 }}>
+                <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
+                  <Box sx={{ width: 36, height: 36, borderRadius: '10px', bgcolor: '#FFFBEB', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <Icon icon='tabler:receipt-2' fontSize='18px' color='#F59E0B' />
+                  </Box>
+                  <Box>
+                    <Typography sx={{ fontWeight: 700, fontSize: '14px', color: '#111827' }}>Recent Transactions</Typography>
+                    <Typography sx={{ color: '#9CA3AF', fontSize: '11px' }}>{transactions.length} recent entries</Typography>
+                  </Box>
+                </Box>
+              </Box>
+              <Divider sx={{ my: 2, borderColor: '#F3F4F6' }} />
+
+              {transactions.length === 0 ? (
+                <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', py: 6, gap: 1 }}>
+                  <Icon icon='tabler:inbox' fontSize='36px' color='#D1D5DB' />
+                  <Typography sx={{ color: '#9CA3AF', fontSize: '13px' }}>No transactions yet</Typography>
+                </Box>
               ) : (
-                <Box sx={{ height: 320, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <Typography variant='body2' color='text.secondary'>Loading chart...</Typography>
+                <Box sx={{ display: 'flex', flexDirection: 'column', gap: 0, maxHeight: 340, overflowY: 'auto',
+                  '&::-webkit-scrollbar': { width: '4px' },
+                  '&::-webkit-scrollbar-track': { background: '#F3F4F6', borderRadius: '4px' },
+                  '&::-webkit-scrollbar-thumb': { background: '#BC5181', borderRadius: '4px' },
+                }}>
+                  {transactions.map((transaction: any, index: number) => (
+                    <Box
+                      key={index}
+                      sx={{
+                        display: 'flex', alignItems: 'center', gap: 2,
+                        py: 1.8,
+                        borderBottom: index < transactions.length - 1 ? '1px dashed #F3F4F6' : 'none',
+                        transition: 'background 0.15s',
+                        borderRadius: '8px', px: 1, mx: -1,
+                        '&:hover': { bgcolor: '#FAFAFA' }
+                      }}
+                    >
+                      <Box sx={{
+                        width: 38, height: 38, borderRadius: '10px',
+                        bgcolor: transaction.iconBg,
+                        display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0,
+                      }}>
+                        <Icon icon={transaction.icon} fontSize='18px' color={transaction.iconColor} />
+                      </Box>
+                      <Box sx={{ flex: 1, minWidth: 0 }}>
+                        <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 0.3 }}>
+                          <Typography sx={{ fontWeight: 600, color: '#111827', fontSize: '12px', lineHeight: 1.3 }}>
+                            {transaction.type}
+                          </Typography>
+                          <Chip
+                            label={`#${transaction.id}`}
+                            size='small'
+                            sx={{ height: 16, fontSize: '9px', fontWeight: 600, bgcolor: '#F3F4F6', color: '#6B7280', '& .MuiChip-label': { px: 0.8 } }}
+                          />
+                        </Box>
+                        <Typography sx={{ color: '#9CA3AF', fontSize: '11px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                          {transaction.party}
+                        </Typography>
+                      </Box>
+                      <Box sx={{ textAlign: 'right', flexShrink: 0 }}>
+                        <Typography sx={{
+                          fontWeight: 700, fontSize: '12px',
+                          color: transaction.isPositive ? '#10B981' : transaction.isPositive === false ? '#EF4444' : '#6B7280',
+                        }}>
+                          {transaction.amount}
+                        </Typography>
+                        <Typography sx={{ color: '#D1D5DB', fontSize: '10px' }}>{transaction.date}</Typography>
+                      </Box>
+                    </Box>
+                  ))}
                 </Box>
               )}
-            </CardContent>
-          </Card>
-        </Grid>
-        <Grid item xs={12} md={4}>
-          <Card
-            sx={{
-              borderRadius: '16px',
-              boxShadow: '0 1px 2px rgba(0,0,0,0.05)',
-              border: 'none',
-              bgcolor: '#FFFFFF',
-              height: '100%'
-            }}
-          >
-            <CardContent sx={{ p: 4 }}>
-              <Typography variant='h6' sx={{ fontWeight: 600, fontSize: '15px', color: '#1F2937', mb: 3.5 }}>
-                Current Transactions
-              </Typography>
-              <Box sx={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
-                {transactions.map((transaction: any, index: number) => (
-                  <Box
-                    key={index}
-                    sx={{
-                      display: 'flex',
-                      alignItems: 'flex-start',
-                      gap: 2,
-                      py: 2.5,
-                      borderBottom: index < transactions.length - 1 ? '1px solid #F3F4F6' : 'none',
-                      transition: 'all 0.2s ease',
-                      '&:hover': {
-                        bgcolor: '#F9FAFB',
-                        borderRadius: '8px',
-                        px: 1.5,
-                        mx: -1.5
-                      }
-                    }}
-                  >
-                    <Box
-                      sx={{
-                        width: 42,
-                        height: 42,
-                        borderRadius: '10px',
-                        bgcolor: transaction.iconBg,
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        flexShrink: 0
-                      }}
-                    >
-                      <Icon icon={transaction.icon} fontSize='20px' color={transaction.iconColor} />
-                    </Box>
-                    <Box sx={{ flex: 1, minWidth: 0 }}>
-                      <Typography variant='body2' sx={{ fontWeight: 600, color: '#1F2937', fontSize: '13px', mb: 0.5, lineHeight: 1.4 }}>
-                        {transaction.type} #{transaction.id}
-                      </Typography>
-                      <Typography variant='caption' sx={{ color: '#9CA3AF', fontSize: '12px', display: 'block', lineHeight: 1.4 }}>
-                        {transaction.party}
-                      </Typography>
-                      <Typography variant='caption' sx={{ color: '#D1D5DB', fontSize: '11px', display: 'block', mt: 0.5 }}>
-                        {transaction.date}
-                      </Typography>
-                    </Box>
-                    <Typography
-                      variant='body2'
-                      sx={{
-                        fontWeight: 700,
-                        fontSize: '13px',
-                        color: transaction.isPositive ? '#10B981' : transaction.isPositive === false ? '#EF4444' : '#6B7280',
-                        flexShrink: 0,
-                        mt: 0.5
-                      }}
-                    >
-                      {transaction.amount}
-                    </Typography>
-                  </Box>
-                ))}
-              </Box>
             </CardContent>
           </Card>
         </Grid>
