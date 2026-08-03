@@ -1,6 +1,6 @@
 import { Checkbox, FormControlLabel } from "@mui/material"
 
-const OMLCheckBox = ({ label, defaultChecked, color, checked, onChange, sx, size, id, indeterminate, disabled }: any) => {
+const SSICheckBox = ({ label, defaultChecked, color, checked, onChange, sx, size, id, indeterminate, disabled }: any) => {
     return (
         <div className="form-group">
             <FormControlLabel
@@ -21,4 +21,4 @@ const OMLCheckBox = ({ label, defaultChecked, color, checked, onChange, sx, size
     )
 }
 
-export default OMLCheckBox
+export default SSICheckBox

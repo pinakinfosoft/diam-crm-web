@@ -13,8 +13,8 @@ const FooterContent = () => {
     <Box sx={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between' }}>
       <Typography sx={{ mr: 2 }}>
         Copyright © {new Date().getFullYear()}{" "}
-        <MuiLink target='_blank' href='https://www.omparticle.com/'>
-          OM Particle
+        <MuiLink target='_blank' href='https://www.silverspecialistinc.com/'>
+          Silver Specialist Inc
         </MuiLink>
         <span className="d-none d-sm-inline-block">, All Rights Reserved.  &nbsp;</span>
         Develope By &nbsp;

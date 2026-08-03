@@ -5,7 +5,7 @@ export const API_ENDPOINT = process.env.NEXT_PUBLIC_API_ENDPOINT || ''
 
 export const IMG_ENDPOINT = process.env.NEXT_PUBLIC_IMG_ENDPOINT || 'https://dr2mfr65joexd.cloudfront.net'
 
-export const PUBLIC_AUTHORIZATION_TOKEN = process.env.NEXT_PUBLIC_AUTHORIZATION_TOKEN || 'PUBLIC_AUTHORIZATION_TOKEN_OMPL'
+export const PUBLIC_AUTHORIZATION_TOKEN = process.env.NEXT_PUBLIC_AUTHORIZATION_TOKEN || 'PUBLIC_AUTHORIZATION_TOKEN_SSI'
 export const CRYPTO_JS_KEY = process.env.CRYPTO_JS_KEY || 'd54g32sgrdd5r84gs134g8ees13ds56g'
 export const CRYPTO_JS_IV = process.env.CRYPTO_JS_IV || 'f4g536g4s3d3r8r64s2sa35jj8ki8ufg'
 
@@ -35,8 +35,8 @@ export const SYSTEM_LOGO = process.env.NEXT_PUBLIC_SYSTEM_LOGO || ''
 
 export const CURRENCY_VALUE = process.env.NEXT_CURRENCY_VALUE || '$'
 
-export const SYSTEM_LOGO_MAIN = process.env.NEXT_SYSTEM_LOGO_MAIN || '/images/OML/omp-logo.svg'
+export const SYSTEM_LOGO_MAIN = process.env.NEXT_SYSTEM_LOGO_MAIN || '/images/SSI/ssi-logo.svg'
 export const SIDEBAR_LOGO = process.env.NEXT_SIDE_BAR_LOGO || '/images/logo.svg'
-export const RESET_PASSWORD_LOGO = process.env.NEXT_SYSTEM_LOGO_MAIN || '/images/OML/omp-logo.svg'
+export const RESET_PASSWORD_LOGO = process.env.NEXT_SYSTEM_LOGO_MAIN || '/images/SSI/ssi-logo.svg'
 
-export const THEME_CONFLIG_TEMPLATENAME = process.env.NEXT_THEME_CONFLIG_TEMPLATENAME || 'OML'
+export const THEME_CONFLIG_TEMPLATENAME = process.env.NEXT_THEME_CONFLIG_TEMPLATENAME || 'SSI'

@@ -8,7 +8,7 @@ import { Icon } from '@iconify/react'
 import DrawerHeader from 'src/customComponents/components/drawer-header'
 import { useEffect, useRef, useState } from 'react'
 import TccInput from 'src/customComponents/Form-Elements/inputField'
-import OMLCheckBox from 'src/customComponents/Form-Elements/check-box'
+import SSICheckBox from 'src/customComponents/Form-Elements/check-box'
 import { GET_ALL_ROLES, GET_ALL_MENU_ITEMS, GET_ALL_ACTIONS, ADD_ROLE_CONFIGURATION, GET_ROLE_CONFIGURATION, UPDATE_ROLE_CONFIGRATION } from 'src/services/AppServices'
 import { appErrors, DEFAULT_STATUS_CODE_SUCCESS } from 'src/AppConstants'
 import { toast } from 'react-hot-toast'
@@ -472,7 +472,7 @@ const Roles = () => {
                 </Box>
               </Tooltip>
             </Box>
-            <OMLCheckBox
+            <SSICheckBox
               label='Select All'
               sx={{ '& .MuiTypography-root': { textTransform: 'capitalize' } }}
               size='small'
@@ -507,7 +507,7 @@ const Roles = () => {
                       >
                         <TableCell colSpan={actionList.length + 1}>
                           <Box display="flex" alignItems="center" justifyContent="space-between" gap={2} >
-                            <OMLCheckBox
+                            <SSICheckBox
                               label={<span style={{ fontWeight: 600, fontSize: '1rem' }}>{item.name}</span>}
                               checked={selectedCheckbox.includes(`${id}-1`)}
                               onChange={() => {
@@ -599,7 +599,7 @@ const Roles = () => {
                                         >
                                           <span style={{ fontWeight: 500 }}>{child.name}</span>
                                           <Box display="flex" alignItems="center" gap={1}>
-                                            <OMLCheckBox
+                                            <SSICheckBox
                                               label="View"
                                               size="small"
                                               checked={isViewSelected}
@@ -675,7 +675,7 @@ const Roles = () => {
 
                                               return (
                                                 <TableCell key={action.id}>
-                                                  <OMLCheckBox
+                                                  <SSICheckBox
                                                     label={action.action_name}
                                                     size="small"
                                                     id={`${subChildId}-${action.action_name}`}
@@ -713,7 +713,7 @@ const Roles = () => {
 
                                       return (
                                         <TableCell key={action.id}>
-                                          <OMLCheckBox
+                                          <SSICheckBox
                                             label={action.action_name}
                                             size="small"
                                             id={`${childId}-${action.action_name}`}

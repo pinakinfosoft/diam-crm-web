@@ -215,7 +215,7 @@ const UserDropdown = (props: Props) => {
           src={
             userAvatar !== null && userAvatar !== undefined
               ? userAvatar
-              : '/images/OML/omp-logo.svg'
+              : '/images/SSI/ssi-logo.svg'
           }
         />
       </Badge>
@@ -243,7 +243,7 @@ const UserDropdown = (props: Props) => {
                 src={
                   userAvatar !== null
                     ? userAvatar
-                    : '/images/OML/omp-logo.svg'
+                    : '/images/SSI/ssi-logo.svg'
                 }
                 sx={{ width: '2.7rem', height: '2.5rem' }}
               />

@@ -54,7 +54,7 @@ const InvoiceUI = () => {
             <div style={{ margin: '10px', border: '1px solid black', borderRadius: '5px', fontFamily: 'Arial, sans-serif' }}>
                 <div style={{ display: 'flex', marginBottom: '10px', padding: '10px', border: '1px solid #000', marginLeft: '5px', marginRight: '5px', marginTop: '5px' }}>
                     <div style={{ display: 'flex', alignItems: 'center' }}>
-                        <img src="/images/OML/oml_invoice_logo.png" style={{ width: '250px', height: '115px' }} />
+                        <img src="/images/SSI/ssi_invoice_logo.png" style={{ width: '250px', height: '115px' }} />
                     </div>
                     <div style={{ display: 'flex', justifyContent: 'flex-end', width: '100%', textAlign: 'end' }}>
                         <div style={{ marginLeft: '5px', marginRight: '5px' }}>
@@ -181,7 +181,7 @@ const InvoiceUI = () => {
                         <p style={{ fontWeight: 'bold', fontSize: '14px' }}>Receiver's Signature</p>
                     </div>
                     <div style={{ fontSize: '18px', width: '50%', borderLeft: '1px solid #000', padding: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                        <p style={{ fontWeight: 'bold', textAlign: 'center' }}>for OM PARTICLE LLP</p>
+                        <p style={{ fontWeight: 'bold', textAlign: 'center' }}>for Silver Specialist Inc</p>
                     </div>
                 </div>
             </div>

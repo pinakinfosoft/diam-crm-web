@@ -153,12 +153,12 @@ const CreditNotePrint = () => {
                         >
                             <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
                                 <img
-                                    src="/images/OML/oml_invoice_logo.png"
+                                    src="/images/SSI/ssi_invoice_logo.png"
                                     alt="Logo"
                                     style={{ height: "55px", objectFit: "contain" }}
                                 />
                                 <div>
-                                    <h1 style={{ margin: 0, fontSize: "22px", fontWeight: "700" }}>OM PARTICLE</h1>
+                                    <h1 style={{ margin: 0, fontSize: "22px", fontWeight: "700" }}>SILVER SPECIALIST INC</h1>
                                     <p style={{ margin: 0, fontSize: "13px", color: "#6b7280" }}>
                                         Diamond Trading Excellence
                                     </p>
@@ -197,7 +197,7 @@ const CreditNotePrint = () => {
                                 {creditNoteData?.original_invoice?.company?.company_address || "N/A"}, {creditNoteData?.original_invoice?.company?.city || ""}, {creditNoteData?.original_invoice?.company?.state || ""} – {creditNoteData?.original_invoice?.company?.pincode || ""}
                             </p>
                             <p style={{ margin: 0 }}>
-                                Email: {creditNoteData?.original_invoice?.company?.email || "N/A"} | Phone: {creditNoteData?.original_invoice?.company?.phone_number || "N/A"} | www.omparticle.com
+                                Email: {creditNoteData?.original_invoice?.company?.email || "N/A"} | Phone: {creditNoteData?.original_invoice?.company?.phone_number || "N/A"} | www.silverspecialistinc.com
                             </p>
                         </div>
                         <div style={{ padding: "10px 36px 36px 36px" }}>

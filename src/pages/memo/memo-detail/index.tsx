@@ -148,15 +148,15 @@ const MemoDetail = () => {
                                     gap: '15px'
                                 }}>
                                     <div style={{ width: '50%', textAlign: 'left', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center' }}>
-                                        <img src="/images/OML/oml_invoice_logo.png" style={{ height: '75px', paddingBottom: '8px' }} />
+                                        <img src="/images/SSI/ssi_invoice_logo.png" style={{ height: '75px', paddingBottom: '8px' }} />
                                         <p style={{ margin: '5px 0', fontSize: '12px', color: '#666', lineHeight: '4px' }}>
                                             1177, Avenue of the Americas, suite 5064, New York, NY-10023
                                         </p>
                                         <p style={{ margin: '5px 0', fontSize: '12px', color: '#666', lineHeight: '4px' }}>
-                                            <strong>Office:</strong> +1(929)-465-5766  | <strong>Email:</strong> omparticleusa@gmail.com
+                                            <strong>Office:</strong> +1(929)-465-5766  | <strong>Email:</strong> silverspecialistincusa@gmail.com
                                         </p>
                                         <p style={{ margin: '5px 0', fontSize: '12px', color: '#666', lineHeight: '4px' }}>
-                                            <strong>Website:</strong> www.omparticle.com
+                                            <strong>Website:</strong> www.silverspecialistinc.com
                                         </p>
                                     </div>
                                     <div style={{ width: '50%', display: 'flex', justifyContent: 'end' }}>
@@ -225,7 +225,7 @@ const MemoDetail = () => {
                                     lineHeight: '13px',
                                     textAlign: 'justify'
                                 }}>
-                                    <strong>Terms & Conditions:</strong> The below mentioned items are under OM PARTICLE USA INC. The person who signs this memorandum is signing in representation and personal capacities and agrees to be personally liable for return of merchandise and/or payment. Memo will be considered as a sale if not returned within 7 days. The merchandise is the property of the seller until purchase and the customer agrees to return to the owner on demand. No right or power is given to sell, pledge, hypothecate or otherwise dispose of the merchandise regardless of prior transaction. A sale of this merchandise can only be effected and title will pass only if and as and when OM PARTICLE USA INC shall agree to such sale and the actual payment of invoice.
+                                    <strong>Terms & Conditions:</strong> The below mentioned items are under SILVER SPECIALIST INC USA INC. The person who signs this memorandum is signing in representation and personal capacities and agrees to be personally liable for return of merchandise and/or payment. Memo will be considered as a sale if not returned within 7 days. The merchandise is the property of the seller until purchase and the customer agrees to return to the owner on demand. No right or power is given to sell, pledge, hypothecate or otherwise dispose of the merchandise regardless of prior transaction. A sale of this merchandise can only be effected and title will pass only if and as and when SILVER SPECIALIST INC USA INC shall agree to such sale and the actual payment of invoice.
                                 </div>
                                 <table style={{ width: "100%", borderCollapse: "collapse", marginTop: "20px" }}>
                                     <thead>
@@ -327,11 +327,11 @@ const MemoDetail = () => {
                                     </p>
                                 </div>
                                 <div style={{ width: '100%', textAlign: 'center', fontSize: '11px', lineHeight: '15px' }} >
-                                    The diamonds herein invoiced have been purchased from legitimate sources not involved in funding conflict, in compliance with UN Resolutions. The Seller hereby guarantees that these diamonds are conflict-free and confirms adherence to the WDC SoW Guidelines. They have not been obtained in violation of application National laws/ or sanctions by the U.S Department of Treasury's office of Foreign Assets (OFAC). The invoice does not contain any diamond (or product containing diamonds) which originated from,manufactured in or transited through Russia. Therefore the shipment is also not subject to restrictions of Reg. EU 833/2014 (Article 3P). The acceptance of goods herein invoiced will be as per WFDB Guidelines.
+                                    The diamonds herein invoiced have been purchased from legitimate sources not involved in funding conflict, in cssiiance with UN Resolutions. The Seller hereby guarantees that these diamonds are conflict-free and confirms adherence to the WDC SoW Guidelines. They have not been obtained in violation of application National laws/ or sanctions by the U.S Department of Treasury's office of Foreign Assets (OFAC). The invoice does not contain any diamond (or product containing diamonds) which originated from,manufactured in or transited through Russia. Therefore the shipment is also not subject to restrictions of Reg. EU 833/2014 (Article 3P). The acceptance of goods herein invoiced will be as per WFDB Guidelines.
                                 </div>
                                 <div style={{ width: '100%', textAlign: 'left', fontSize: '15px', paddingTop: '15px', lineHeight: '20px', display: 'flex', flexDirection: 'column' }} >
                                     <span>
-                                        <strong>ACH/WIRE/CHECK:</strong> OM PARTICLE USA INC
+                                        <strong>ACH/WIRE/CHECK:</strong> SILVER SPECIALIST INC USA INC
                                     </span>
                                     <span>
                                         <strong>BANK:</strong> J P MORGAN CHASE BANK
@@ -346,7 +346,7 @@ const MemoDetail = () => {
                                         <strong>Swift code –</strong> CHASUS33XXX
                                     </span>
                                     <span>
-                                        <strong>Zelle Email:</strong> omparticleusa@gmail.com
+                                        <strong>Zelle Email:</strong> silverspecialistincusa@gmail.com
                                     </span>
                                 </div>
                                 {/* <div style={{ width: '100%', textAlign: 'left', fontSize: '9px', paddingTop: '6px' }} >

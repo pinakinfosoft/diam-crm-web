@@ -36,7 +36,7 @@ const BulkUploadPacketFile = () => {
     // ---- const ---- //
     // const path = process.env.NEXT_PUBLIC_IMG_ENDPOINT
 
-    const URL = 'https://omparticle.s3.ap-south-1.amazonaws.com/packet-diamond-bulk-sheet.xlsx'
+    const URL = 'https://silverspecialistinc.s3.ap-south-1.amazonaws.com/packet-diamond-bulk-sheet.xlsx'
 
     // `${path}SAMPLE_PRODUCT_Import.xlsx`
 

@@ -128,7 +128,7 @@ const VerticalNavHeader = (props: Props) => {
         userNavMenuBranding(props)
       ) : (
         <LinkStyled href='/'>
-          <LogoIllustration alt='logo' src={navCollapsed === true && navHover === false ? `/images/OML/omp-logo.svg` : `${SIDEBAR_LOGO}`} sx={{ width: navCollapsed === true && navHover === false ? 'auto' : '95%' }} />
+          <LogoIllustration alt='logo' src={navCollapsed === true && navHover === false ? `/images/SSI/ssi-logo.svg` : `${SIDEBAR_LOGO}`} sx={{ width: navCollapsed === true && navHover === false ? 'auto' : '95%' }} />
 
           {/* <HeaderTitle variant='h6' sx={{ ...menuCollapsedStyles, ...(navCollapsed && !navHover ? {} : { ml: 2.5 }) }}>
             {themeConfig.templateName}

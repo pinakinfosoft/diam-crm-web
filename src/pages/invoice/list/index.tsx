@@ -67,7 +67,7 @@ const Invoice = () => {
         <div style={{ borderBottom: "1px solid black", padding: "16px" }}>
           <div style={{ display: "flex", alignItems: "center" }}>
             <div style={{ flex: "0 0 16.66%" }}>
-              <img src="/images/OML/oml_invoice_logo.png" alt="Logo" height={90} width={200} />
+              <img src="/images/SSI/ssi_invoice_logo.png" alt="Logo" height={90} width={200} />
             </div>
             <div style={{ flex: "1", textAlign: "center" }}>
               <h5 style={{ fontWeight: "bold", color: "blue", margin: "0", fontSize: "20px", marginBottom: "5px" }}>

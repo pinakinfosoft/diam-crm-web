@@ -694,7 +694,7 @@ const InventoryByWeightRangeReport = () => {
     const styledRows = getStyledInventoryRows()
     const headers = ['Sr.', 'Color', 'Intensity', 'Clarity', 'Pcs', 'Carat']
     const worksheetData: any[][] = [
-      ['OM PARTICLE - INVENTORY REPORT'],
+      ['SILVER SPECIALIST INC - INVENTORY REPORT'],
       ['Grouped by Color  •  Intensity  •  Clarity'],
       [],
       headers,
@@ -870,7 +870,7 @@ const InventoryByWeightRangeReport = () => {
       doc.setFont('helvetica', 'bold')
       doc.setFontSize(14)
       doc.setTextColor(255, 255, 255)
-      doc.text('OM PARTICLE - INVENTORY REPORT', marginX + contentWidth / 2, y + 19, { align: 'center' })
+      doc.text('SILVER SPECIALIST INC - INVENTORY REPORT', marginX + contentWidth / 2, y + 19, { align: 'center' })
       y += titleHeight
 
       doc.setFillColor(230, 128, 214)

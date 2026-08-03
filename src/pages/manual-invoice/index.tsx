@@ -655,7 +655,7 @@ const ManualMmeo = () => {
                                         <Box sx={{ display: 'flex', flexDirection: 'column' }}>
                                             <Box sx={{ mb: 6, display: 'flex', alignItems: 'center' }}>
                                                 {/* eslint-disable-next-line jsx-a11y/alt-text */}
-                                                <img src='/images/OML/omp-logo.svg' height={50} width={50} />
+                                                <img src='/images/SSI/ssi-logo.svg' height={50} width={50} />
                                                 <Typography variant='h4' sx={{ ml: 2.5, fontWeight: 700, lineHeight: '24px' }}>
                                                     {themeConfig.templateName}
                                                 </Typography>
@@ -666,17 +666,17 @@ const ManualMmeo = () => {
                                                         <Typography sx={{ mb: 2, color: 'text.secondary' }}>M-24, Gujarat Hira Bourse, gems and jewellery park, ONGC Road, Icchapore, Surat – 394510, Gujarat
                                                         </Typography>
                                                         <Typography sx={{ mb: 2, color: 'text.secondary' }}><strong style={{ marginRight: "2px" }} >MOB: </strong> 1234567890</Typography>
-                                                        <Typography sx={{ color: 'text.secondary' }}><strong style={{ marginRight: "2px" }} >Email: </strong>omparticlellp@gmail.com</Typography>
+                                                        <Typography sx={{ color: 'text.secondary' }}><strong style={{ marginRight: "2px" }} >Email: </strong>silverspecialistinc@gmail.com</Typography>
                                                     </>
                                                     : selectCountry === "3" ?
                                                         <>
                                                             <Typography sx={{ mb: 2, color: 'text.secondary' }}>1177, Avenue of the Americas, suite 5064, New York, NY-10023
                                                             </Typography>
                                                             <Typography sx={{ mb: 2, color: 'text.secondary' }}>
-                                                                <strong>Office:</strong> +1(929)-465-5766  | <strong>Email:</strong> omparticleusa@gmail.com
+                                                                <strong>Office:</strong> +1(929)-465-5766  | <strong>Email:</strong> silverspecialistincusa@gmail.com
                                                             </Typography>
                                                             <Typography sx={{ color: 'text.secondary' }}>
-                                                                <strong>Website:</strong> www.omparticle.com
+                                                                <strong>Website:</strong> www.silverspecialistinc.com
                                                             </Typography>
                                                         </>
                                                         : selectCountry === "33" ?

@@ -31,7 +31,7 @@ const DeleteBulkUploadFile = () => {
 
     // ---- const ---- //
 
-    const URL = 'https://ompl-dev.s3.ap-south-1.amazonaws.com/Stock-bulk-delete.xlsx'
+    const URL = 'https://ssi-dev.s3.ap-south-1.amazonaws.com/Stock-bulk-delete.xlsx'
 
     // ---- function ---- //
 

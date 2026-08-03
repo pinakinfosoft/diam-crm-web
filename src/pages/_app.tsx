@@ -144,7 +144,7 @@ const App = (props: ExtendedAppProps) => {
       }}
     >
       <div className='shimmer'>
-        <img src='/images/OML/Login_logo.jpg' alt='Logo' />
+        <img src='/images/SSI/Login_logo.jpg' alt='Logo' />
       </div>
     </div>
   )

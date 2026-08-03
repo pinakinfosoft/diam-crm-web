@@ -216,7 +216,7 @@ const LoginPage = () => {
                       onBlur={onBlur}
                       onChange={onChange}
                       error={Boolean(errors.email)}
-                      placeholder='superadmin@ompl.in'
+                      placeholder='superadmin@ssi.in'
                     />
                   )}
                 />

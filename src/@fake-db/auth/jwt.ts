@@ -18,7 +18,7 @@ const users: UserDataType[] = [
     password: 'admin',
     fullName: 'John Doe',
     username: 'johndoe',
-    email: 'superadmin@Oml.co'
+    email: 'superadmin@ssi.co'
   },
   {
     id: 2,
@@ -26,7 +26,7 @@ const users: UserDataType[] = [
     password: 'client',
     fullName: 'Jane Doe',
     username: 'janedoe',
-    email: 'client@Oml.com'
+    email: 'client@ssi.com'
   }
 ]
 

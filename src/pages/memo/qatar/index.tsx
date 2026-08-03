@@ -25,10 +25,10 @@ function JewelryMemoStaticUI() {
 
     const invoiceData = {
         company: {
-            name: "OM PARTICLE USA INC",
+            name: "SILVER SPECIALIST INC USA INC",
             address: "1177 Avenue of America, 5064",
             contact: "Phone: +1 (929)707 6400, (929)707 6404",
-            email: "omparticleusa@gmail.com",
+            email: "silverspecialistincusa@gmail.com",
         },
         invoiceDetails: {
             invoiceNumber: "021",
@@ -140,7 +140,7 @@ function JewelryMemoStaticUI() {
                                     alignItems: 'center',
                                     color: '#448EE2'
                                 }}>
-                                    <i style={{ fontSize: '14px', marginRight: '8px' }}>📍</i> OM PARTICLE DIAMOND & JEWELLERY <br />
+                                    <i style={{ fontSize: '14px', marginRight: '8px' }}>📍</i> SILVER SPECIALIST INC DIAMOND & JEWELLERY <br />
                                     Office 308, 3rd Floor, Regus Doha Bank Street Business Centre
                                     <br />
                                     Blue Tower, 2nd Signal, Bank Street, P.O Box 55918, Doha - Qatar
@@ -171,7 +171,7 @@ function JewelryMemoStaticUI() {
                                 justifyContent: 'center',
                                 alignItems: 'center'
                             }}>
-                                <img src="/images/OML/oml_invoice_logo.png" alt="Logo" style={{ height: '100px', width: '220px' }} />
+                                <img src="/images/SSI/ssi_invoice_logo.png" alt="Logo" style={{ height: '100px', width: '220px' }} />
                             </div>
                             <div style={{ gridColumn: 'span 4' }}>
                                 <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', lineHeight: '0px' }}>
@@ -324,7 +324,7 @@ function JewelryMemoStaticUI() {
                             </div>
                             <div style={{ flex: 1 }}>
                                 <div>
-                                    <span style={{ fontSize: '16px', lineHeight: '1', color: '#448EE2' }}>For, OMPARTICLE DIAMOND & JEWELLERY : ______________________</span>
+                                    <span style={{ fontSize: '16px', lineHeight: '1', color: '#448EE2' }}>For, SILVER SPECIALIST INC DIAMOND & JEWELLERY : ______________________</span>
                                 </div>
                             </div>
                         </div>

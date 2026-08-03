@@ -48,7 +48,7 @@ const InvoiceData = () => {
                 <div style={{ borderBottom: "1px solid black", padding: "16px" }}>
                     <div style={{ display: "flex", alignItems: "center" }}>
                         <div style={{ flex: "0 0 16.66%" }}>
-                            <img src="/images/OML/oml_invoice_logo.png" alt="Logo" height={90} width={200} />
+                            <img src="/images/SSI/ssi_invoice_logo.png" alt="Logo" height={90} width={200} />
                         </div>
                         <div style={{ flex: "1", textAlign: "center" }}>
                             <h5 style={{ fontWeight: "bold", color: "blue", margin: "0", fontSize: "20px", marginBottom: "5px" }}>
@@ -60,7 +60,7 @@ const InvoiceData = () => {
                                 M-24, Gujarat Hira Bourse, gems and jewellery park, ONGC Road, Icchapore, Surat – 394510, Gujarat
                             </p>
                             <p style={{ margin: "0", fontSize: "12px" }}><strong style={{ marginRight: "2px" }} >MOB: </strong> 1234567890</p>
-                            <p style={{ margin: "0", fontSize: "12px" }}><strong style={{ marginRight: "2px" }} >Email: </strong>omparticlellp@gmail.com</p>
+                            <p style={{ margin: "0", fontSize: "12px" }}><strong style={{ marginRight: "2px" }} >Email: </strong>silverspecialistinc@gmail.com</p>
                             <p style={{ margin: "0", fontWeight: "bold", fontSize: "12px" }}>
                                 MSME No.:
                                 {/* {invoiceDetailsData?.registration_number} */}

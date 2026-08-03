@@ -75,7 +75,7 @@ function JewelryMemoStaticUI() {
                                     alignItems: 'center',
                                     color: '#301934'
                                 }}>
-                                    <i style={{ fontSize: '14px', marginRight: '8px' }}>📍</i> OM PARTICLE DIAMOND & JEWELLERY <br />
+                                    <i style={{ fontSize: '14px', marginRight: '8px' }}>📍</i> SILVER SPECIALIST INC DIAMOND & JEWELLERY <br />
                                     Office 308, 3rd Floor, Regus Doha Bank Street Business Centre
                                     <br />
                                     Blue Tower, 2nd Signal, Bank Street, P.O Box 55918, Doha - Qatar
@@ -106,7 +106,7 @@ function JewelryMemoStaticUI() {
                                 justifyContent: 'center',
                                 alignItems: 'center'
                             }}>
-                                <img src="/images/OML/oml_invoice_logo.png" alt="Logo" style={{ height: '100px', width: '220px' }} />
+                                <img src="/images/SSI/ssi_invoice_logo.png" alt="Logo" style={{ height: '100px', width: '220px' }} />
                             </div>
                             <div style={{ gridColumn: 'span 4' }}>
                                 <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', lineHeight: '0px' }}>
@@ -370,23 +370,23 @@ function JewelryMemoStaticUI() {
                                 paddingBottom: "15px",
                             }}
                         >
-                            <a href="mailto:omparticledoha@gmail.com" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
-                                ✉ omparticledoha@gmail.com
+                            <a href="mailto:silverspecialistincdoha@gmail.com" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
+                                ✉ silverspecialistincdoha@gmail.com
                             </a>
-                            <a href="https://www.omparticle.com" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
-                                🌐 www.omparticle.com
+                            <a href="https://www.silverspecialistinc.com" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
+                                🌐 www.silverspecialistinc.com
                             </a>
-                            <a href="https://www.instagram.com/omparticlellp" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
-                                📷 @omparticlellp
+                            <a href="https://www.instagram.com/silverspecialistinc" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
+                                📷 @silverspecialistinc
                             </a>
-                            <a href="https://www.twitter.com/OmParticlellp1" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
-                                ✖ @OmParticlellp1
+                            <a href="https://www.twitter.com/SilverSpecialistInc1" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
+                                ✖ @SilverSpecialistInc1
                             </a>
-                            <a href="https://www.facebook.com/OMParticle" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
-                                📘 OM Particle
+                            <a href="https://www.facebook.com/SilverSpecialistInc" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
+                                📘 Silver Specialist Inc
                             </a>
-                            <a href="https://www.linkedin.com/company/om-particle-llp" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
-                                🔗 Om Particle LLP
+                            <a href="https://www.linkedin.com/company/silver-specialist-inc" style={{ textDecoration: "none", color: "#fff", fontSize: "14px" }}>
+                                🔗 Silver Specialist Inc
                             </a>
                         </div>
 
